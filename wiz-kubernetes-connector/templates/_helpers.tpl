@@ -2,8 +2,7 @@
 Expand the name of the chart.
 */}}
 {{- define "wiz-kubernetes-connector.name" -}}
-{{- $nameOverride := coalesce .Values.global.nameOverride .Values.nameOverride }}
-{{- default .Chart.Name $nameOverride | trunc 63 | trimSuffix "-" }}
+{{- coalesce .Values.global.nameOverride .Values.nameOverride .Values.global.clusterDisplayName .Values.clusterDisplayName .Values.autoCreateConnector.connectorName .Chart.Name | trunc 63 | trimSuffix "-" }}
 {{- end }}
 
 {{/*

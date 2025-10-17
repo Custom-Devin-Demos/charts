@@ -2,8 +2,9 @@
 # This is a YAML-formatted file.
 # Declare variables to be passed into your templates.
 
-nameOverride: "" # Override the release’s name.
-fullnameOverride: "" # Override the release’s full name.
+nameOverride: "" # Override the release's name.
+fullnameOverride: "" # Override the release's full name.
+clusterDisplayName: "" # Optional. Name to use for the cluster in both Wiz API registration and Kubernetes resource naming. Affects sensor deployment names.
 
 # Labels applied on all the resources (not used for selection)
 commonLabels: {}

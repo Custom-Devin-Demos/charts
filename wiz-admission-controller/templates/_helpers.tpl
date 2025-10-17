@@ -2,8 +2,7 @@
 Expand the name of the chart.
 */}}
 {{- define "wiz-admission-controller.name" -}}
-{{- $nameOverride := coalesce .Values.global.nameOverride .Values.nameOverride }}
-{{- default .Chart.Name $nameOverride | trunc 63 | trimSuffix "-" }}
+{{- coalesce .Values.global.nameOverride .Values.nameOverride .Values.global.clusterDisplayName .Values.clusterDisplayName .Chart.Name | trunc 63 | trimSuffix "-" }}
 {{- end }}
 
 {{/*

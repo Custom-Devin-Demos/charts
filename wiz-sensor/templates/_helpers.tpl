@@ -2,7 +2,7 @@
 Expand the name of the chart.
 */}}
 {{- define "wiz-sensor.name" -}}
-{{- coalesce .Values.global.nameOverride .Values.nameOverride .Chart.Name | trunc 63 | trimSuffix "-" }}
+{{- coalesce .Values.global.nameOverride .Values.nameOverride .Values.global.clusterDisplayName .Values.clusterDisplayName .Chart.Name | trunc 63 | trimSuffix "-" }}
 {{- end }}
 
 {{/*

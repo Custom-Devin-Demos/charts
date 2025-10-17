@@ -4,6 +4,7 @@
 
 # override default application name
 nameOverride: "wiz-broker"
+clusterDisplayName: "" # Optional. Name to use for the cluster in both Wiz API registration and Kubernetes resource naming. Affects broker deployment names.
 enabled: true
 commonLabels: {} # Labels applied on all the resources (not used for selection)
 
